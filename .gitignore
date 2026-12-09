@@ -1,0 +1,23 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# 模型权重、训练输出与大缓存（统一走 Google Drive，不推 GitHub）
+*.safetensors
+*.pth
+*.pt
+*.bin
+checkpoints/
+outputs/
+results/*.jsonl
+
+# 版权小说原文切片、真实训练/评测集与本地中间抽取缓存（严禁推公开仓库，仅保留原创脱敏样例）
+data/*.jsonl
+!data/sample_format.jsonl
+
+# 密钥与敏感配置（严禁上传）
+.env
+*key*
+config.json
